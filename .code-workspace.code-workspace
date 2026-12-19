@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "S10(ABAP)",
+			"uri": "adt://s10"
+		},
+		{
+			"path": "../MYMCP"
+		}
+	],
+	"settings": {}
+}
