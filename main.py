@@ -8,6 +8,21 @@ Add User
 5. Check whether employee id already exist
 6. If yes tehn reject the entry
 7. Othewrwise add 
+
+View all Employee
+1. Display all employee
+2. If empty then come back with a message
+
+Search for a specific employee
+1. Take ID of employee 
+2. Display the specific employee
+
+Average Salary
+1. Do the sum of salaries 
+2. Divide by the total no. of employees
+
+Delete Employee
+1. Delete a specific employee or delete all based on the input
 '''
 employee = []
 
